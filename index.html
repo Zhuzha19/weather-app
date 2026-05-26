@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погодное приложение</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrap">
+        <div class="card">
+            <div class="top">
+                <h2>🌤️ Погода</h2>
+                <button class="btn" id="refreshBtn">🔄 Обновить</button>
+            </div>
+            
+            <div class="search">
+                <input type="text" id="cityInput" placeholder="Название города..." value="Москва">
+                <button class="btn" id="searchBtn">🔍 Поиск</button>
+                <button class="btn" id="geoBtn">📍</button>
+            </div>
+            
+            <div class="status" id="status">Введите город или используйте геолокацию 🌤️</div>
+            
+            <div class="content" id="weatherContent" style="display: none;">
+                <div id="place" class="place"></div>
+                <div id="desc" class="desc"></div>
+                <div id="icon"></div>
+                
+                <div class="mainRow">
+                    <div class="temp">
+                        <span id="temp"></span>°
+                    </div>
+                    <div class="details">
+                        <div class="detail">🌡️ Ощущается <br> <span id="feels"></span>°</div>
+                        <div class="detail">💨 Ветер <br> <span id="wind"></span> m/s</div>
+                        <div class="detail">💧 Влажность <br> <span id="hum"></span>%</div>
+                        <div class="detail">☁️ Облачность <br> <span id="cloud"></span>%</div>
+                    </div>
+                </div>
+                
+                <div class="hourly">
+                    <div style="margin-bottom: 10px;">📊 Почасовой прогноз</div>
+                    <div class="hourlyList" id="hourlyList"></div>
+                </div>
+                
+                <div class="updated" id="updated"></div>
+            </div>
+            
+            <div class="hint">🌍 Данные от Open-Meteo</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
